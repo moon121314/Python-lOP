@@ -9,5 +9,7 @@
         "desktop.ini": true,
         "*.swp": true,
         "*.tmp": true
-    }
+    },
+    "explorer.excludeGitIgnore": false,
+    "search.useIgnoreFiles": false
 }
